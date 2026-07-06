@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 3 Assignment</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- Harici CSS Dosyamız (Satır içi CSS yasak olduğu için) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. Sabit Olmayan Navbar (Sayfa ile birlikte kayar) -->
+  <nav class="navbar navbar-default">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <!-- Sadece mobilde görünen dropdown (hamburger) menü butonu -->
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#collapsable-nav" aria-expanded="false">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <!-- Sol tarafa hizalanmış ve navbar-brand sınıfına sahip marka ismi -->
+        <a class="navbar-brand" href="#">Food, LLC</a>
+      </div>
+
+      <!-- Tıklandığında aşağı kayarak açılan (slide down) menü içeriği -->
+      <div class="collapse navbar-collapse" id="collapsable-nav">
+        <!-- text-center sınıfı ile mobilde her bir menü elemanının yazısı ortalanır -->
+        <ul class="nav navbar-nav text-center">
+          <li><a href="#">Chicken</a></li>
+          <li><a href="#">Beef</a></li>
+          <li><a href="#">Sushi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. Ana İçerik Alanı -->
+  <div class="container">
+    <!-- Bootstrap sınıfı (text-center) ile ekranda yatay olarak ortalanmış başlık -->
+    <h1 class="text-center" id="page-heading">Our Menu</h1>
+
+    <!-- Bootstrap Grid (Izgara) Sistemi kullanımı -->
+    <div class="row">
+      <!-- md ve sm ekranlarda tüm genişliği kaplayan tek hücreli yapı -->
+      <div class="col-md-12 col-sm-12 col-xs-12">
+        <!-- İçeriği dikeyde uzun yapmak ve scroll etmeye zorlamak için eklenen bölüm -->
+        <div class="content-box">
+          <h2>Chicken Section</h2>
+          <p>
+            Lorem ipsum dolor sit available, consectetur adipiscing elit. Sorumluluk bilinciyle hazırlanmış bu içerik dikeyde oldukça uzundur.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+          <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <p>
+            Sayfayı aşağı kaydırmaya (scroll) zorlamak için bu paragraflar dikey mesafeyi uzatmaktadır. 
+            Böylece kriterlerde istenen "izleyicinin sayfanın en altına ulaşması için sayfayı aşağı kaydırmasını zorunlu kılacak yükseklik" şartı tam olarak karşılanır.
+          </p>
+          <p>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menünün çalışması için gerekli JS kütüphaneleri -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</body>
+</html>

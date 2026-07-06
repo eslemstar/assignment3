@@ -1,0 +1,31 @@
+/* Harici CSS Dosyası */
+
+/* Sayfa başlığının üst boşluğu */
+#page-heading {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* İçerik kutusunun tasarımı ve dikeyde scroll etmeye zorlayacak yükseklik ayarı */
+.content-box {
+    background-color: #f8f9fa;
+    padding: 30px;
+    margin-bottom: 50px;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    /* Kullanıcıyı kesinlikle aşağı kaydırmaya zorlamak için min-height ekledik */
+    min-height: 900px; 
+}
+
+/* Mobil görünümde menü elemanlarının alt alta tam genişlikte düzgün ortalanması için ek stil */
+@media (max-width: 767px) {
+    .navbar-nav {
+        margin: 7.5px -15px;
+    }
+    .navbar-nav > li > a {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #e7e7e7;
+    }
+}
